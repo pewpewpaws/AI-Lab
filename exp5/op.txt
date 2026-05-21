@@ -1,0 +1,21 @@
+Initial Stack
+A
+B C
+D
+Goal Stack
+A B C
+D
+
+Initial state (3 stacks):
+Stack 1: A 
+Stack 2: B C 
+Stack 3: D 
+Goal state (3 stacks):
+Stack 1 A B C 
+Stack 2 D 
+Stack 3 
+Heuristic 1 visited states: 5
+Heuristic 2 visited states: 15
+Heuristic 3 visited states: 12
+
+Best Heuristic: h1

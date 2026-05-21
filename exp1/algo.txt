@@ -1,0 +1,25 @@
+Experiment 1: 8-Puzzle Solver using BFS
+Objective: Solve the 8-puzzle problem using the Breadth First Search technique.
+
+Input: Initial arrangement of the 8-puzzle board, Goal arrangement of the 8-puzzle board
+Output: Number of moves required to reach the goal, Total number of states visited during the search
+
+
+1. Start.
+2. Read the initial state (9 numbers) and goal state (9 numbers) from the user.
+3. Define the NEIGHBORS map: for each position 0–8, list the positions the blank (0) can legally swap with.
+4. Create a queue containing [initial_state, moves=0] and an empty visited list.
+5. Repeat while the queue is not empty:
+   a. Dequeue the front element (current_state, moves).
+   b. If current_state is in visited, skip it.
+   c. Mark current_state as visited.
+   d. If current_state equals the goal_state, return (moves, visited_count) and stop.
+   e. Find the index of the blank tile (0) in current_state.
+   f. For each neighbor index in NEIGHBORS[blank_index]:
+      i.  Copy current_state into a new list.
+      ii. Swap blank with the neighbor tile.
+      iii.If the new state is not already visited, enqueue it with moves + 1.
+6. If the queue is exhausted without finding the goal, return None (no solution).
+7. Print the number of moves and total visited states.
+8. Stop.
+

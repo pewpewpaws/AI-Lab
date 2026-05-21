@@ -1,0 +1,16 @@
+Enter number of missionaries: 3 
+Enter number of cannibals: 3
+Solution Found in 11 moves
+Visted States: 13
+Missionaries: 3, Cannibals: 3, Boat: Left
+Missionaries: 2, Cannibals: 2, Boat: Right
+Missionaries: 3, Cannibals: 2, Boat: Left
+Missionaries: 3, Cannibals: 0, Boat: Right
+Missionaries: 3, Cannibals: 1, Boat: Left
+Missionaries: 1, Cannibals: 1, Boat: Right
+Missionaries: 2, Cannibals: 2, Boat: Left
+Missionaries: 0, Cannibals: 2, Boat: Right
+Missionaries: 0, Cannibals: 3, Boat: Left
+Missionaries: 0, Cannibals: 1, Boat: Right
+Missionaries: 0, Cannibals: 2, Boat: Left
+Missionaries: 0, Cannibals: 0, Boat: Right

@@ -1,0 +1,35 @@
+Experiment 4: Missionaries and Cannibals using A* Algorithm
+Objective: Implement the A* algorithm to solve the Missionaries and Cannibals problem.
+
+Input: Number of missionaries, Number of cannibals
+Output: Number of moves to transport everyone, Total states visited, Step-by-step state of missionaries, cannibals, and boat at each move
+
+
+1. Start.
+2. Read the number of missionaries (mcount) and cannibals (ccount) from the user.
+3. Define the validity check isvalid(m, c):
+   a. Return False if m or c is out of range [0, 3].
+   b. Return False if missionaries on the left bank are present but outnumbered by cannibals (m > 0 and m < c).
+   c. Return False if missionaries on the right bank are present but outnumbered (3-m > 0 and 3-m < 3-c).
+   d. Otherwise return True.
+4. Define heuristic h(state) = m + c (total people remaining on the left bank).
+5. Set start = (mcount, ccount, 1) and goal = (0, 0, 0).
+   (State: missionaries on left, cannibals on left, boat side — 1=left, 0=right.)
+6. Compute h = heuristic(start), g = 0, f = g + h.
+7. Initialize a min-heap with (f, g, start, path=[start]) and an empty visited list.
+8. Repeat while the priority queue is not empty:
+   a. Pop the state with the lowest f: (f, g, current, path).
+   b. If current == goal, return (g, visited_count, path) and stop.
+   c. If current is in visited, skip it.
+   d. Mark current as visited.
+   e. Generate neighbors using moves: (0,1), (0,2), (2,0), (1,0), (1,1).
+      - If boat is on the left (boat=1): subtract move from (m, c), set boat=0.
+      - If boat is on the right (boat=0): add move to (m, c), set boat=1.
+      - Only keep neighbors that pass isvalid.
+   f. For each valid neighbor not in visited:
+      - new_g = g + 1, new_h = heuristic(neighbor), new_f = new_g + new_h.
+      - Push (new_f, new_g, neighbor, path + [neighbor]).
+9. If no solution is found, return None.
+10. Print the number of moves, visited states, and the full path of states.
+11. Stop.
+

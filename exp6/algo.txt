@@ -1,0 +1,29 @@
+Experiment 6: Map Colouring using Backtracking
+Objective: Implement the Map Colouring problem using Backtracking.
+
+Input: List of regions, List of available colors, Neighboring regions for each region
+Output: Color assigned to each region such that no two adjacent regions share the same color
+
+
+1. Start.
+2. Read the list of regions from the user.
+3. Read the list of available colors from the user.
+4. Read the neighbors for each region from the user.
+5. Define issafe(region, color, assignment):
+   a. For each neighbor of the region, check if the neighbor has already been assigned the same color.
+   b. If yes, return False. Otherwise return True.
+6. Define solve(index, assignment):
+   a. If index equals the total number of regions, all regions are colored — return the assignment.
+   b. Select the region at the current index.
+   c. For each color in the colors list:
+      i.  If issafe(region, color, assignment) is True:
+          - Assign the color to the region.
+          - Recursively call solve(index + 1, assignment).
+          - If the recursive call returns a valid assignment, return it.
+          - Otherwise, remove the color assignment (backtrack).
+   d. If no color works for this region, return None.
+7. Call solve(0, {}) to start the search.
+8. If a solution is found, print each region with its assigned color.
+9. If no solution exists, print "No solution".
+10. Stop.
+

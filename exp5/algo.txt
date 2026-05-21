@@ -1,0 +1,34 @@
+Experiment 5: Blocks World Domain using Best-First Search
+Objective: Solve the Blocks World problem using Best-First Search with three different heuristic functions and compare results.
+
+Input: Initial configuration of blocks across 3 stacks, Goal configuration of blocks across 3 stacks
+Output: Number of states visited by each of the three heuristics (h1, h2, h3), Name of the best-performing heuristic
+
+
+Heuristic Functions:
+  h1 — Misplaced blocks: count blocks not in their correct goal position within each stack.
+  h2 — Wrong stack: count blocks not in their goal stack (regardless of position within stack).
+  h3 — Weighted: add 2 for each block in the wrong stack, 1 for each block in the right stack but wrong position.
+
+Algorithm (run once for each heuristic):
+1. Start.
+2. Read the initial configuration of 3 stacks and the goal configuration of 3 stacks from the user.
+3. Compute h = heuristic(initial, goal).
+4. Initialize a min-heap (priority queue) with (h, initial_state) and an empty visited list.
+5. Repeat while the priority queue is not empty:
+   a. Pop the state with the lowest h value: (h, current_state).
+   b. If current_state is in visited, skip it.
+   c. Mark current_state as visited.
+   d. If current_state == goal_state, return visited_count and stop.
+   e. For each stack i (0–2) that is non-empty:
+      For each other stack j (0–2, j != i):
+        i.  Deep-copy current_state.
+        ii. Pop the top block from stack i and push it onto stack j.
+        iii.If new_state is not in visited:
+            - new_h = heuristic(new_state, goal)
+            - Push (new_h, new_state) onto the priority queue.
+6. Return visited_count if goal is reached, else None.
+7. Repeat steps 3–6 for all three heuristics and record the visited count for each.
+8. Print visited counts for h1, h2, h3 and identify the best heuristic (fewest visited states).
+9. Stop.
+

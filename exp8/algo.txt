@@ -1,0 +1,37 @@
+Experiment 8: Tic-Tac-Toe using Minimax
+Objective: Implement Tic-Tac-Toe using the Minimax adversarial search algorithm. The human plays X and the AI plays O.
+
+Input: Player's chosen board position (1–9) at each turn
+Output: Board state displayed after each move, Final game result — Player Wins, AI Wins, or Draw
+
+
+1. Start.
+2. Initialize a 3x3 board with all cells set to '_' (empty).
+3. Define evaluate(board):
+   a. Check all rows, columns, and both diagonals.
+   b. Return +10 if X has three in a row, -10 if O has three in a row, 0 otherwise.
+4. Define moves_left(board): return True if any cell contains '_', else False.
+5. Define minimax(board, isMax):
+   a. Compute score = evaluate(board). If score is +10 or -10, return it.
+   b. If no moves are left, return 0 (draw).
+   c. If isMax (X's turn):
+      - Try every empty cell, place X, recurse with isMax=False.
+      - Return the maximum score found.
+   d. Else (O's turn):
+      - Try every empty cell, place O, recurse with isMax=True.
+      - Return the minimum score found.
+   e. Restore the cell after each recursive call.
+6. Define best_move(board):
+   a. For every empty cell, place O and call minimax(board, True).
+   b. Return the cell (row, col) that yields the minimum score.
+7. Game loop — repeat while the board has moves left and no winner:
+   a. Display the current board.
+   b. Read the human's move (1–9) and map to (row, col).
+   c. If the cell is already taken, prompt again.
+   d. Place X on the chosen cell.
+   e. If the game is over (X wins or board full), break.
+   f. Compute the AI's best move and place O.
+8. Display the final board.
+9. Evaluate the final board and print the result: "You Win!", "AI Wins!", or "Draw!".
+10. Stop.
+

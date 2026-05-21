@@ -1,0 +1,15 @@
+Initial State: 1 2 3 5 6 0 7 8 4
+Goal State: 1 2 3 5 8 6 0 7 4
+
+ --- Initial Board ---
+1 2 3
+5 6 0
+7 8 4
+
+ --- Goal Board ---
+1 2 3
+5 8 6
+0 7 4
+Solving...
+Solution found in 3 moves
+Visited States: 3

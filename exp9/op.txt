@@ -1,0 +1,5 @@
+Alpha-Beta Pruning
+Pruned at MAX Node
+Pruned at MAX Node
+Pruned at MIN node
+Final Result =  3

@@ -1,0 +1,48 @@
+
+ --- Crypt Arithmetic Solver ---
+----------------------------------------
+Solving:  EAT+THAT=APPLE
+Solution Found
+A = 1
+E = 8
+H = 2
+L = 3
+P = 0
+T = 9
+Equation:
+EAT + THAT = APPLE
+819 + 9219 = 10038
+
+----------------------------------------
+Solving:  POINT+ZERO=ENERGY
+Solution Found
+E = 1
+G = 7
+I = 5
+N = 0
+O = 8
+P = 9
+R = 6
+T = 4
+Y = 2
+Z = 3
+Equation:
+POINT + ZERO = ENERGY
+98504 + 3168 = 101672
+
+----------------------------------------
+Solving:  CROSS+ROADS=DANGER
+Solution Found
+A = 5
+C = 9
+D = 1
+E = 4
+G = 7
+N = 8
+O = 2
+R = 6
+S = 3
+Equation:
+CROSS + ROADS = DANGER
+96233 + 62513 = 158746
+

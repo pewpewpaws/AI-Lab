@@ -1,0 +1,30 @@
+Experiment 10: Travelling Salesman Problem using Hill Climbing
+Objective: Implement and test Hill Climbing based search to solve the Travelling Salesman Problem.
+
+Input: Number of cities, Distance matrix (cost between every pair of cities)
+Output: Initial random route and its distance, Each improved route found during climbing, Final best route and shortest distance
+
+
+1. Start.
+2. Read the number of cities (n) and the n x n distance matrix from the user.
+3. Define total_distance(route, graph):
+   a. Append the starting city to the end of the route to form a complete cycle.
+   b. Sum the distances between consecutive cities in the cycle and return the total.
+4. Define get_neighbors(route):
+   a. For every pair of distinct positions (i, j) in the route:
+      - Swap the cities at positions i and j to create a new route.
+      - Add the new route to the neighbors list.
+   b. Return all neighbor routes.
+5. Generate a random initial route (shuffle of cities 0 to n-1).
+6. Compute the initial cost using total_distance.
+7. Print the initial route and distance.
+8. Repeat (Hill Climbing loop):
+   a. Generate all neighbor routes using get_neighbors.
+   b. Find the neighbor with the lowest total distance.
+   c. If the best neighbor's cost is greater than or equal to the current cost, stop (local minimum reached).
+   d. Otherwise, update the current route and cost to the best neighbor.
+   e. Print the improved route and distance.
+9. Append the starting city to the final route to show the complete cycle.
+10. Print the final best route and shortest distance found.
+11. Stop.
+

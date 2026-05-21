@@ -1,0 +1,26 @@
+Experiment 9: CPU Scheduling Algorithms
+Objective: Simulate CPU scheduling algorithms including FCFS, SJF, SRTF, Priority (Preemptive and Non-Preemptive), and Round Robin.
+
+1. Start.
+2. Read the number of processes (n) from the user.
+3. Read the Arrival Time, Burst Time, and Priority for each process.
+4. Execute First Come First Serve (FCFS):
+  a. Sort processes by arrival time.
+  b. Process each sequentially, calculating completion time, turnaround time, and waiting time.
+5. Execute Shortest Job First (SJF):
+  a. At each time unit, select the available process with the shortest burst time.
+  b. Execute it to completion.
+6. Execute Shortest Remaining Time First (SRTF):
+  a. At each time unit, select the available process with the shortest remaining burst time.
+  b. Execute it for 1 unit of time and update remaining time.
+7. Execute Priority Scheduling (Non-Preemptive):
+  a. At each time unit, select the available process with the highest priority.
+  b. Execute it to completion.
+8. Execute Priority Scheduling (Preemptive):
+  a. At each time unit, select the available process with the highest priority.
+  b. Execute it for 1 unit of time and check again.
+9. Execute Round Robin (RR):
+  a. Maintain a time quantum Q.
+  b. Execute each available process for at most Q units of time in a cyclical manner until all processes complete.
+10. For each algorithm, calculate and print the average Waiting Time (WT) and Turnaround Time (TAT).
+11. Stop.

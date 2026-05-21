@@ -1,0 +1,14 @@
+TSP using Hill Climbing
+Enter number of cities: 4
+Enter Distance Matrix:
+0 10 15 20
+10 0 35 25
+15 35 0 30
+20 25 30 0
+Initial Route : [2, 1, 0, 3]
+Initial Distance : 95
+Better Route:  [3, 1, 0, 2]
+Distance:  80
+
+Final Best Route : [3, 1, 0, 2, 3]
+Shortest Distance : 80

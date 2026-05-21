@@ -1,0 +1,21 @@
+Enter regions: WA NT SA Q NSW V T
+Enter colors: RED GREEN BLUE
+Enter neighbors
+WA: NT SA 
+NT: WA SA Q
+SA: WA NT Q NSW V
+Q: NT SA NWS
+NSW: Q SA V
+V: SA NSW
+T: 
+
+Solving...
+
+Solution
+WA -> RED
+NT -> GREEN
+SA -> BLUE
+Q -> RED
+NSW -> GREEN
+V -> RED
+T -> RED

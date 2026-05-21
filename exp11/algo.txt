@@ -1,0 +1,35 @@
+Experiment 11: Travelling Salesman Problem using Simulated Annealing
+Objective: Implement the Simulated Annealing search algorithm to solve the Travelling Salesman Problem.
+
+Input: Number of cities, Distance matrix (cost between every pair of cities)
+Output: Initial random route and its distance, Each new best route found during annealing, Final best route and shortest distance
+
+
+1. Start.
+2. Read the number of cities (n) and the n x n distance matrix from the user.
+3. Define total_distance(route, graph):
+   a. Append the starting city to the end of the route to form a complete cycle.
+   b. Sum the distances between consecutive cities in the cycle and return the total.
+4. Define get_neighbor(route):
+   a. Copy the current route.
+   b. Pick two random positions i and j and swap the cities at those positions.
+   c. Return the new route.
+5. Generate a random initial route (shuffle of cities 0 to n-1).
+6. Compute the initial cost. Set best_route = initial route, best_cost = initial cost.
+7. Set temperature = 100, cooling_rate = 0.95.
+8. Print the initial route and distance.
+9. Repeat while temperature > 1 (Simulated Annealing loop):
+   a. Generate a neighbor route using get_neighbor.
+   b. Compute new_cost for the neighbor.
+   c. Compute diff = new_cost - current_cost.
+   d. Accept the neighbor if:
+      - diff < 0 (it is a better route), OR
+      - random() < exp(-diff / temperature) (probabilistic acceptance of worse routes).
+   e. If accepted, update current_route and current_cost.
+   f. If current_cost < best_cost, update best_route and best_cost and print the improvement.
+   g. Decrease temperature: temperature = temperature * cooling_rate.
+10. After the loop ends, return best_route and best_cost.
+11. Append the starting city to best_route to show the complete cycle.
+12. Print the final best route and shortest distance found.
+13. Stop.
+
